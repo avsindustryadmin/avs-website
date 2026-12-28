@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "name": "China: 40 MW / 80 MWh",
+   "text": "Solar storage station\nCommissioned: Dec 2023"
+  },
+  {
+   "name": "Singapore: 100 kW / 215 kWh",
+   "text": "C&I, PV-storage-EV with EMS\nCommissioned: Jan 2024"
+  },
+  {
+   "name": "Croatia: 0.78 MW / 1.56 MWh",
+   "text": "C&I\nCommissioned: May 2025"
+  },
+  {
+   "name": "Estonia: 2 MW / 4 MWh",
+   "text": "PV storage\nCommissioned: Jun 2025"
+  },
+  {
+   "name": "Sweden: 0.5 MW / 1 MWh",
+   "text": "C&I\nCommissioned: Sep 2025"
+  },
+  {
+   "name": "Nigeria: 1.25 MW / 1.29 MWh",
+   "text": "Mine microgrid, PV-battery-diesel\nCommissioned: Oct 2025"
+  },
+  {
+   "name": "Germany: 125 kW / 261 kWh",
+   "text": "C&I\nCommissioned: Jan 2026"
+  },
+  {
+   "name": "Ukraine: 0.5 MW / 1 MWh",
+   "text": "C&I\nCommissioned: Jan 2026"
+  },
+  {
+   "name": "Estonia: 1 MW / 2 MWh",
+   "text": "Backup power\nCommissioned: Apr 2026"
+  },
+  {
+   "name": "Sweden: 125 kW / 261 kWh",
+   "text": "EV charging\nCommissioned: Oct 2026"
+  },
+  {
+   "name": "Estonia: 250 kW / 522 kWh",
+   "text": "C&I\nCommissioned: Oct 2026"
+  },
+  {
+   "name": "Slovenia: Multiple projects",
+   "text": "C&I, installed by distributor\nCommissioned: 2026"
+  }
+ ]
+}

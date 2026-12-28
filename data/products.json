@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "name": "Premium LFP cells",
+   "text": "314Ah, 588Ah and 52Ah prismatic cells",
+   "specs": "",
+   "image": ""
+  },
+  {
+   "name": "Battery pack commodities",
+   "text": "Cooling plates, busbars, end plates, insulation, slave BMS and HV boxes",
+   "specs": "",
+   "image": ""
+  },
+  {
+   "name": "Chillers",
+   "text": "Liquid cooling units for BESS",
+   "specs": "",
+   "image": ""
+  },
+  {
+   "name": "Residential ESS",
+   "text": "Home storage and UPS applications",
+   "specs": "",
+   "image": ""
+  },
+  {
+   "name": "C&I ESS",
+   "text": "261 kWh liquid-cooled cabinet",
+   "specs": "",
+   "image": ""
+  },
+  {
+   "name": "Grid BESS",
+   "text": "5.016 MWh, IP54: certified version available, certificates on request.\n6.26 MWh: certification planned.",
+   "specs": "",
+   "image": ""
+  },
+  {
+   "name": "Stackers",
+   "text": "BESS stacking equipment",
+   "specs": "",
+   "image": ""
+  },
+  {
+   "name": "AGVs",
+   "text": "Automated vehicles for pack lines and container bays",
+   "specs": "",
+   "image": ""
+  },
+  {
+   "name": "Straddle carriers",
+   "text": "Handling for 20 ft BESS containers",
+   "specs": "",
+   "image": ""
+  },
+  {
+   "name": "EOL testers",
+   "text": "Automated end-of-line testing",
+   "specs": "",
+   "image": ""
+  }
+ ]
+}

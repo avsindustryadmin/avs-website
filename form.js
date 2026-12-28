@@ -1,0 +1,4 @@
+const KEY=''; // paste your Web3Forms access key between the quotes
+document.querySelectorAll('form').forEach(f=>f.onsubmit=async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f)),sub=f.dataset.s;
+if(!KEY){location.href='mailto:solutions@avsindustryltd.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(Object.entries(d).map(x=>x.join(': ')).join('\n'));return}
+const b=f.querySelector('button');try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({access_key:KEY,subject:sub,...d})});if(!r.ok)throw 0;f.reset();b.textContent='Enquiry sent'}catch{b.textContent='Not sent. Please email us.'}});
