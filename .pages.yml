@@ -1,0 +1,59 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: products
+    label: Products
+    type: file
+    path: data/products.json
+    format: json
+    fields:
+      - name: items
+        label: Products
+        type: object
+        list: true
+        fields:
+          - { name: name, type: string }
+          - { name: text, type: text }
+          - { name: specs, type: text }
+          - { name: image, type: image }
+  - name: blog
+    label: Blog
+    type: file
+    path: data/blog.json
+    format: json
+    fields:
+      - name: items
+        label: Blog
+        type: object
+        list: true
+        fields:
+          - { name: title, type: string }
+          - { name: date, type: date }
+          - { name: text, type: text }
+  - name: projects
+    label: Projects
+    type: file
+    path: data/projects.json
+    format: json
+    fields:
+      - name: items
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: name, type: string }
+          - { name: text, type: text }
+  - name: gallery
+    label: Project photos
+    type: file
+    path: data/gallery.json
+    format: json
+    fields:
+      - name: items
+        label: Photos
+        type: object
+        list: true
+        fields:
+          - { name: image, type: image }
+          - { name: caption, type: string }
