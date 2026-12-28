@@ -1,1 +1,91 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blog | AVS Industry Ltd</title><meta name="description" content="Battery and energy storage insights."><link rel="stylesheet" href="styles.css"><header><b>AVS INDUSTRY LTD</b><nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="blog.html" aria-current=page>Blog</a><a href="contact.html">Contact</a></nav></header><main><h1>Blog</h1><div id=list></div><script src="list.js" data-src="data/blog.json"></script></main><footer><p><a href="mailto:solutions@avsindustryltd.com">solutions@avsindustryltd.com</a><p>Headquarters, London: 20 Wenlock Road, London N1 7GU, United Kingdom<br>India Operating Centre: Pune, Maharashtra 411014, India</footer></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Industry Insights & Blog | AVS Industry Ltd — BESS & Gigafactory Intelligence</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left"><span class="top-bar-badge">UK Headquartered</span><span>BESS Design • Gigafactory Industrialization • Global Supply Chain Partner</span></div>
+      <div class="top-bar-right"><a href="tel:+447599279120">UK: +44 7599 279120</a><a href="https://wa.me" target="_blank" rel="noopener">India / WhatsApp: +91 9225335638</a><a href="mailto:info@avsindustryltd.com">info@avsindustryltd.com</a></div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo"><img src="images/avs-logo.png" alt="AVS Industry Ltd" onerror="this.style.display='none'" /><div class="brand-text"><span class="brand-title">AVS INDUSTRY LTD</span><span class="brand-sub">Engineering a Sustainable Future</span></div></a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="blog.html" class="active">Insights</a>
+        <a href="contact.html" class="nav-cta">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero" style="padding: 64px 0;">
+    <div class="container">
+      <div class="hero-eyebrow">Technical Briefings &amp; Market Intelligence</div>
+      <h1>AVS Energy Storage &amp; Gigafactory Insights</h1>
+      <p class="hero-lead">Field-tested perspectives on utility BESS bankability, +55°C thermal engineering, 40%+ Make-in-India localization, and MWh-to-GWh battery manufacturing.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Featured Articles &amp; Briefings</div>
+        <h2>Latest Technical Publications</h2>
+      </div>
+      <div id="blog-list" class="apps-grid" style="margin-bottom: 48px;">
+        <div class="product-card">
+          <div class="product-img-wrap"><span class="product-badge">Execution &amp; Scale</span><img src="images/hero-bess-ecosystem.png" alt="Why Battery and BESS Execution Stalls" /></div>
+          <div class="product-body">
+            <h3>Why Battery &amp; BESS Projects Fail in the Gap Between Engineering and Execution</h3>
+            <p>Addressing the five real bottlenecks holding back commercial scale: the Localization Gap, Ramp &amp; CAPEX Gap, Bankability Gap, Technology Silos, and Circularity.</p>
+            <a href="contact.html" class="product-link">Discuss With Our Engineers →</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img-wrap"><span class="product-badge">Utility BESS</span><img src="images/product-utility-container.png" alt="5.016 MWh and 6.26 MWh DC Block Architecture" /></div>
+          <div class="product-body">
+            <h3>Engineering 5.016 MWh &amp; 6.26 MWh DC Blocks for +55°C Ambient Grid Duty</h3>
+            <p>How closed-loop glycol-water liquid cooling, UL 9540A fire mitigation, and IS 1893 seismic design protect long-term IPP returns.</p>
+            <a href="products.html#utility-bess" class="product-link">View DCB-5000 Architecture →</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img-wrap"><span class="product-badge">Localization &amp; ToT</span><img src="images/product-cells-pack.png" alt="40% Make in India BESS Localization Roadmap" /></div>
+          <div class="product-body">
+            <h3>Compressing Time-to-Market to 6–12 Months via Hands-On Technology Transfer</h3>
+            <p>A structured CKD/SKD-to-40%+ domestic value addition roadmap covering 314Ah LFP pack assembly, EOL testing, and BIS/CEA compliance.</p>
+            <a href="services.html" class="product-link">Explore ToT Roadmap →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="images/avs-logo.png" alt="AVS Industry Ltd" onerror="this.style.display='none'" /><h4>AVS INDUSTRY LTD</h4><p style="font-size: 0.9rem; margin-bottom: 10px;">UK-headquartered BESS design, hands-on Technology Transfer (ToT), Gigafactory industrialization, and certified LFP supply partner.</p><p style="font-size: 0.82rem; color: var(--avs-green-bright); font-weight: 600;">Registered in England &amp; Wales</p></div>
+        <div class="footer-col"><h5>Global Offices</h5><div class="office-block"><strong>Global Headquarters (United Kingdom)</strong>AVS Industry Ltd<br />20 Wenlock Road, London, N1 7GU, United Kingdom<br />Registered in England &amp; Wales</div><div class="office-block"><strong>India Regional Operations</strong>India Engineering &amp; Operations Hub<br />Pune, Maharashtra, India<br />Serving India, APAC &amp; Middle East client engagements</div></div>
+        <div class="footer-col"><h5>Direct Contact</h5><div class="office-block"><strong>UK Hotline</strong><a href="tel:+447599279120">+44 7599 279120</a></div><div class="office-block"><strong>India Direct / WhatsApp</strong><a href="https://wa.me" target="_blank" rel="noopener">+91 9225335638</a></div><div class="office-block"><strong>Corporate &amp; Technical Desk</strong><a href="mailto:info@avsindustryltd.com">info@avsindustryltd.com</a><br /><a href="mailto:solutions@avsindustryltd.com">solutions@avsindustryltd.com</a></div></div>
+        <div class="footer-col"><h5>Quick Navigation</h5><ul class="footer-links"><li><a href="about.html">About Us &amp; Leadership</a></li><li><a href="products.html">5-Pillar Product Portfolio</a></li><li><a href="services.html">ToT &amp; Gigafactory Services</a></li><li><a href="projects.html">Track Record &amp; Projects</a></li><li><a href="blog.html">Industry Insights &amp; Blog</a></li><li><a href="contact.html">Contact &amp; Proposals</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 AVS Industry Ltd (UK). All Rights Reserved.</span><span>UK • Europe • US • India • Vietnam • China</span></div>
+    </div>
+  </footer>
+  <div class="floating-contact"><a href="https://wa.me" target="_blank" rel="noopener" class="float-btn float-whatsapp">💬 WhatsApp India</a><a href="tel:+447599279120" class="float-btn float-call">📞 Call UK HQ</a></div>
+  <script src="list.js"></script>
+  <script>
+    const menuBtn = document.getElementById('mobileMenuBtn');
+    const navLinks = document.getElementById('navLinks');
+    if (menuBtn && navLinks) { menuBtn.addEventListener('click', () => { navLinks.classList.toggle('open'); }); }
+  </script>
+</body>
+</html>
