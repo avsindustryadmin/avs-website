@@ -491,3 +491,11 @@ section {
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-light);
   border-left: 4px solid var(--navy-secondary);
+css
+/* Header Logo Image */
+.brand-logo img {
+  height: 44px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
