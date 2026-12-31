@@ -1,150 +1,190 @@
+---
+
+### 2. `index.html` (Homepage)
+Save this file at the root of your repository as `index.html`:
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AVS Industry Ltd | BESS Complete Solutions, Gigafactory ToT & Supply Chain</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Battery &amp; BESS Engineering, Manufacturing Solutions | AVS Industry</title>
+  <meta name="description" content="AVS Industry Ltd provides battery and BESS engineering, gigafactory solutions, technology transfer and energy storage systems. UK headquarters, India APAC operations.">
+  <meta name="keywords" content="Battery engineering company, BESS engineering solutions, Battery energy storage systems, Gigafactory setup, Battery technology transfer, Battery manufacturing solutions, Utility-scale BESS, Commercial and industrial BESS, LFP battery cells, Battery manufacturing industrialisation, BESS project engineering, Battery testing and certification, Battery supply chain solutions, Energy storage technical advisory, BESS container engineering, Battery cabinet manufacturing">
+  <link rel="canonical" href="https://avsindustryltd.com/">
+  <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <div class="top-bar-left">
-        <span class="top-bar-badge">UK Headquartered</span>
-        <span>BESS Design • Gigafactory Industrialization • Global Supply Chain Partner</span>
-      </div>
-      <div class="top-bar-right">
-        <a href="tel:+447599279120">UK: +44 7599 279120</a>
-        <a href="https://wa.me" target="_blank" rel="noopener">India / WhatsApp: +91 9225335638</a>
-        <a href="mailto:info@avsindustryltd.com">info@avsindustryltd.com</a>
-      </div>
-    </div>
-  </div>
+
+  <!-- Header Navigation -->
   <header class="site-header">
     <div class="container nav-wrapper">
-      <a href="index.html" class="brand-logo">
-        <img src="images/avs-logo.png" alt="AVS Industry Ltd" onerror="this.style.display='none'" />
-        <div class="brand-text">
-          <span class="brand-title">AVS INDUSTRY LTD</span>
-          <span class="brand-sub">Engineering a Sustainable Future</span>
-        </div>
+      <a href="/" class="brand-logo" aria-label="AVS Industry Ltd Home">
+        <span class="brand-mark">AVS</span>
+        <span>AVS INDUSTRY LTD</span>
       </a>
-      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
-      <nav class="nav-links" id="navLinks">
-        <a href="index.html" class="active">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="products.html">Products</a>
-        <a href="services.html">Services</a>
-        <a href="projects.html">Projects</a>
-        <a href="blog.html">Insights</a>
-        <a href="contact.html" class="nav-cta">Contact Us</a>
+      <button class="mobile-menu-btn" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navMenu">
+          <li><a href="/" class="active">Home</a></li>
+          <li><a href="/about-us/">About Us</a></li>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/products/">Products</a></li>
+          <li><a href="/insights-resources/">Insights &amp; Resources</a></li>
+          <li><a href="/contact/" class="nav-cta">Contact Us</a></li>
+        </ul>
       </nav>
     </div>
   </header>
+
+  <!-- Hero Section -->
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <div class="hero-eyebrow">UK Corporate Governance • Global Execution</div>
-        <h1>From Cell to Pack, Gigafactory &amp; Site — <span>BESS Complete Solution.</span></h1>
-        <p class="hero-lead">AVS Industry Ltd combines British engineering governance with a vetted 5 GWh+ manufacturing ecosystem across the UK, US, Europe, Vietnam, China, and India—delivering certified Utility &amp; C&amp;I BESS, hands-on Technology Transfer (ToT), and turnkey factory setup.</p>
-        <div class="hero-actions">
-          <a href="#products" class="btn btn-primary">Explore 5-Pillar Portfolio →</a>
-          <a href="#contact" class="btn btn-outline-light">Request Techno-Commercial Dossier</a>
-        </div>
-        <div class="hero-capabilities-strip">
-          <span class="cap-pill">Utility 5.016 / 6.26 MWh</span>
-          <span class="cap-pill">C&amp;I 261 kWh – 2 MWh</span>
-          <span class="cap-pill">Hands-On ToT (6–12 Mo)</span>
-          <span class="cap-pill">40%+ India Localization</span>
-          <span class="cap-pill">LFP Cells, CKD &amp; 60T Handling</span>
+        <span class="eyebrow">AVS Industry Ltd</span>
+        <h1>Engineering the Future of Energy Storage</h1>
+        <p class="lead-subtitle">Global Engineering Expertise. Advanced Technology. Excellence in Execution.</p>
+        <p><strong>From Strategic Vision to Advanced Battery Technology, Manufacturing and Energy Storage Deployment.</strong></p>
+        <p>AVS Industry Ltd delivers integrated engineering, technology and manufacturing solutions across the battery and energy storage value chain. Our capabilities span strategic business advisory, advanced battery engineering, gigafactory development, technology transfer, BESS project engineering and high-performance energy storage solutions.</p>
+        <p>Combining engineering expertise, manufacturing knowledge and international technology partnerships, we support businesses in developing, industrialising and scaling competitive energy storage operations.</p>
+        <div class="btn-group">
+          <a href="/services/" class="btn btn-primary">Explore Our Solutions</a>
+          <a href="/contact/" class="btn btn-secondary">Discuss Your Project</a>
         </div>
       </div>
-      <div class="hero-visual-card">
-        <div class="hero-visual-img">
-          <img src="images/hero-bess-ecosystem.png" alt="AVS Industry Ltd BESS Ecosystem" />
-        </div>
-        <div class="hero-spec-mini">
-          <div class="mini-stat"><strong>5.016 / 6.26 MWh</strong><span>20ft ISO High-Cube DC Block</span></div>
-          <div class="mini-stat"><strong>261 kWh / 125 kW</strong><span>C&amp;I &amp; Data Centre All-in-One</span></div>
-          <div class="mini-stat"><strong>IEC / UL / BIS</strong><span>UL 9540A &amp; CEA Grid Compliant</span></div>
-          <div class="mini-stat"><strong>+55°C Duty</strong><span>Engineered for High-Ambient Grids</span></div>
-        </div>
+      <div class="hero-media">
+        <img src="/images/hero-bess-ecosystem.png" alt="AVS Industry Ltd Integrated Battery Engineering, Manufacturing and Utility-Scale BESS Ecosystem">
       </div>
     </div>
   </section>
-  <section class="metrics-bar">
-    <div class="container metrics-grid">
-      <div class="metric-item"><div class="metric-number">17.5 GWh+</div><div class="metric-label">Global Hands-On Battery &amp; BESS Leadership Experience</div></div>
-      <div class="metric-item"><div class="metric-number">5 GWh+</div><div class="metric-label">India &amp; Partner Battery Manufacturing Footprint</div></div>
-      <div class="metric-item"><div class="metric-number">1.15 GWh</div><div class="metric-label">Ongoing NTPC Utility BESS EPC Technical Support</div></div>
-      <div class="metric-item"><div class="metric-number">6–12 Mos</div><div class="metric-label">Compressed Concept-to-Certified Prototype Launch</div></div>
-    </div>
-  </section>
-  <section class="section" id="about">
+
+  <!-- Integrated Solutions Section -->
+  <section class="section-white">
     <div class="container">
       <div class="section-header">
-        <div class="section-tag">About AVS Industry Ltd</div>
-        <h2>Operators, Not Theorists — Closing the Execution Gap in Energy Storage</h2>
-        <p>Bridging international safety standards with localized manufacturing mastery and bankable grid deployment.</p>
+        <span class="eyebrow">Capabilities &amp; Advisory</span>
+        <h2>Integrated Solutions for the Energy Storage Industry</h2>
+        <p class="lead-subtitle">Strategic Insight. Engineering Excellence. Manufacturing Capability.</p>
+        <p>From business strategy and technology development to manufacturing industrialisation and project deployment, AVS provides integrated solutions aligned with the technical and commercial requirements of each engagement.</p>
       </div>
-      <div class="about-grid">
-        <div class="about-story">
-          <p><strong>AVS Industry Ltd (UK)</strong> was founded by practitioners who have scaled multi-GWh battery facilities and utility-scale BESS installations across the UK, Europe, the US, Japan, Vietnam, and India. While many battery ventures stall between chemistry selection and commercial execution, AVS provides one accountable engineering and supply chain partner from molecule to megawatt.</p>
-          <p>Through our global execution engine—combining <strong>UK/US system architecture</strong>, a <strong>5 GWh partner manufacturing hub in Vietnam (135+ engineers)</strong>, <strong>Tier-1 cell &amp; CKD sourcing in China</strong>, and <strong>regional operations in Pune, India</strong>—we empower OEMs, IPPs, and industrial enterprises to deploy certified products and establish localized manufacturing lines with 40%+ domestic value addition.</p>
-          <div style="margin-top: 24px;"><a href="about.html" class="btn btn-outline-dark">Meet Leadership &amp; Global Team →</a></div>
+      <div class="grid-3">
+        <div class="card card-accent-top">
+          <div>
+            <h3>Strategic Business &amp; Technical Advisory</h3>
+            <p>Board-level commercial strategy, technology assessment, capital investment planning and project bankability guidance across lithium-ion and BESS ventures.</p>
+          </div>
+          <a href="/services/" class="card-link">Learn More &rarr;</a>
         </div>
-        <div class="vm-stack">
-          <div class="vm-card vision">
-            <h3>Our Vision</h3>
-            <p>To enable localized, bankable, and scalable battery and energy storage ecosystems worldwide.</p>
+        <div class="card card-accent-top">
+          <div>
+            <h3>Battery &amp; Mechanical Structural Engineering</h3>
+            <p>End-to-end cell-to-pack design, thermal management, BESS container fabrication engineering, precision cabinet manufacturing and electrical integration.</p>
           </div>
-          <div class="vm-card">
-            <h3>Our Mission</h3>
-            <p>We transfer technology, advise strategically, and build the industrial capability to manufacture and deploy battery businesses end-to-end.</p>
+          <a href="/services/" class="card-link">Learn More &rarr;</a>
+        </div>
+        <div class="card card-accent-top">
+          <div>
+            <h3>Gigafactory Setup &amp; Technology Transfer</h3>
+            <p>Manufacturing industrialisation, production line architecture, CKD/SKD localisation programmes and international technology transfer execution.</p>
           </div>
+          <a href="/services/" class="card-link">Learn More &rarr;</a>
         </div>
       </div>
     </div>
   </section>
-  <section class="section section-alt" id="applications">
+
+  <!-- Products Portfolio Overview -->
+  <section class="section-pearl">
     <div class="container">
-      <div class="section-header centered">
-        <div class="section-tag">Grid &amp; Industrial Applications</div>
-        <h2>Engineered for Bankable Energy Storage Across Every Load Profile</h2>
-        <p>Standardized and custom LFP storage architectures built for continuous high-ambient duty and rapid ROI.</p>
+      <div class="section-header">
+        <span class="eyebrow">Technology &amp; Supply</span>
+        <h2>Comprehensive Battery &amp; Energy Storage Portfolio</h2>
+        <p class="lead-subtitle">From Grade-A LFP Cells to Utility-Scale BESS and Manufacturing Systems.</p>
       </div>
-      <div class="apps-grid">
-        <div class="app-card"><div class="app-icon">⚡</div><h3>Peak Shaving &amp; Tariff Arbitrage</h3><p>Charge during off-peak tariff windows and discharge during peak demand to cut industrial demand charges.</p></div>
-        <div class="app-card"><div class="app-icon">☀️</div><h3>Solar &amp; Wind Firming</h3><p>Store surplus renewable generation, eliminate curtailment, and deliver dispatchable FDRE/RTC grid power.</p></div>
-        <div class="app-card"><div class="app-icon">🏢</div><h3>Data Centre &amp; Critical UPS</h3><p>High-reliability 20 kWh – 2 MWh liquid-cooled backup replacing diesel generators with zero-transfer resilience.</p></div>
-        <div class="app-card"><div class="app-icon">🔌</div><h3>EV Charging Hub Optimization</h3><p>Buffer ultra-fast DC charger surges on constrained feeders while unlocking new energy-trading revenue.</p></div>
-        <div class="app-card"><div class="app-icon">🏭</div><h3>Power Quality &amp; Microgrids</h3><p>Prevent voltage sags, flicker, and production downtime for heavy manufacturing and industrial parks.</p></div>
-        <div class="app-card"><div class="app-icon">⚙️</div><h3>Localized Gigafactory &amp; CKD Scale</h3><p>Enable domestic pack assemblers with pre-validated 314Ah/588Ah designs, CKD kits, and automated lines.</p></div>
+      <div class="grid-3">
+        <div class="card">
+          <div>
+            <div class="card-img-wrap">
+              <img src="/images/prod-avs5000l-5mwh.png" alt="AVS5000L 5.016 MWh and 6.26 MWh Utility-Scale Containerised BESS">
+            </div>
+            <h3>Utility-Scale BESS</h3>
+            <p>5.016 MWh and 6.26 MWh 20ft high-cube liquid-cooled containerised energy storage systems engineered for grid and renewable integration.</p>
+          </div>
+          <a href="/products/utility-scale-bess/" class="card-link">View Utility-Scale BESS &rarr;</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-img-wrap">
+              <img src="/images/prod-l800-pro-836kwh.png" alt="Commercial and Industrial Liquid-Cooled BESS Cabinets">
+            </div>
+            <h3>Commercial &amp; Industrial BESS</h3>
+            <p>261 kWh and 836 kWh liquid-cooled outdoor BESS cabinets designed for peak shaving, solar integration and industrial energy resilience.</p>
+          </div>
+          <a href="/products/commercial-industrial-bess/" class="card-link">View C&amp;I BESS &rarr;</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-img-wrap">
+              <img src="/images/prod-lfp-cells-lineup.png" alt="Premium Grade-A Prismatic LFP Battery Cells Lineup">
+            </div>
+            <h3>Premium Grade-A LFP Battery Cells</h3>
+            <p>High-cycle prismatic LFP cells across 52Ah, 314Ah, 588Ah and 628Ah formats supporting electric mobility and stationary storage.</p>
+          </div>
+          <a href="/products/lfp-battery-cells/" class="card-link">View LFP Cells &rarr;</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-img-wrap">
+              <img src="/images/prod-pack-components.png" alt="Battery Pack Components Busbars Cooling Plates and Harnesses">
+            </div>
+            <h3>Battery Pack Components &amp; CKD/SKD</h3>
+            <p>Precision busbars, liquid cooling plates, CCS, BMS/EMS hardware, HV boxes and complete BESS CKD/SKD supply kits for localised assembly.</p>
+          </div>
+          <a href="/products/bess-ckd-skd/" class="card-link">View Components &amp; CKD/SKD &rarr;</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-img-wrap">
+              <img src="/images/prod-pack-cluster-cycler.png" alt="Battery Testing and Validation Equipment">
+            </div>
+            <h3>Battery Testing &amp; Validation Equipment</h3>
+            <p>BMS testers, module EOL systems, battery pack testers and high-voltage BESS cluster testing solutions up to 1500V/3000V.</p>
+          </div>
+          <a href="/products/battery-testing-equipment/" class="card-link">View Testing Equipment &rarr;</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-img-wrap">
+              <img src="/images/prod-straddle-carrier.png" alt="BESS Container Straddle Carrier, AGV Transfer Carts and Pack Handling Robots">
+            </div>
+            <h3>Manufacturing &amp; Material Handling Equipment</h3>
+            <p>Straddle carriers, BESS AGV transfer carts and automated pack insertion robots supporting manufacturing and industrial logistics.</p>
+          </div>
+          <a href="/products/battery-material-handling-equipment/" class="card-link">View Material Handling &rarr;</a>
+        </div>
+      </div>
+      <div class="btn-group">
+        <a href="/products/" class="btn btn-primary">Explore Our Products</a>
       </div>
     </div>
   </section>
-  <section class="section" id="products">
+
+  <!-- Why AVS Section -->
+  <section class="section-white">
     <div class="container">
-      <div class="section-header centered">
-        <div class="section-tag">Our Products &amp; Supply Chain</div>
-        <h2>Five Integrated Pillars — From Tier-1 LFP Cells to 6.26 MWh Grid Blocks</h2>
-        <p>Certified turnkey energy storage systems alongside complete battery pack commodities, testing cyclers, and heavy yard handling equipment.</p>
+      <div class="section-header">
+        <span class="eyebrow">Why Choose AVS</span>
+        <h2>Why AVS?</h2>
+        <p class="lead-subtitle">Engineering Discipline. Integrated Solutions. Accountable Delivery.</p>
       </div>
-      <div class="products-5-grid">
-        <article class="product-card">
-          <div class="product-img-wrap"><span class="product-badge">5 kWh – 20 kWh</span><img src="images/product-residential-bess.png" alt="Residential and UPS BESS" /></div>
-          <div class="product-body">
-            <h3>1. Residential &amp; UPS BESS</h3>
-            <p>Wall-mounted and stackable LFP home and critical backup storage engineered for seamless solar integration and long cycle life.</p>
-            <ul class="product-bullets">
-              <li>5 kWh to 20 kWh modular LFP architectures</li>
-              <li>Clean diesel-generator replacement for homes &amp; offices</li>
-              <li>High-safety LiFePO4 chemistry with smart BMS protection</li>
-            </ul>
-            <a href="products.html#residential" class="product-link">View Specifications →</a>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-img-wrap"><span class="product-badge">20 kWh – 2 MWh</span><img src="images/product-ci-cabinet.png" alt="EGS261K-T125 C&I BESS Cabinet" /></div>
-          <div class="product-body">
-            <h3>2. C&amp;I &amp; Data Centre BESS</h3>
+      <div class="grid-3">
+        <div class="card card-accent-gold">
+          <div>
+            <span class="pillar-num">1</span>
+            <h3>Engineering-Led Expertise</h3>
