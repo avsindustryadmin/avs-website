@@ -495,3 +495,8 @@ p {
   object-fit: cover;
   display: block;
 }
+.card-img-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
