@@ -1,483 +1,60 @@
-/* ==========================================================================
-   AVS INDUSTRY LTD — Corporate Design System
-   Palette: Deep Navy (#0F1E36), Steel Slate (#2E4057), Gold (#C5A059),
-            Pure White (#FFFFFF), Pearl (#F4F6F9)
-   ========================================================================== */
-
-:root {
-  --primary-navy: #0F1E36;
-  --primary-navy-dark: #091324;
-  --steel-slate: #2E4057;
-  --accent-gold: #C5A059;
-  --accent-gold-hover: #B08D46;
-  --bg-white: #FFFFFF;
-  --bg-pearl: #F4F6F9;
-  --text-dark: #1A2433;
-  --text-muted: #526071;
-  --border-light: #DCE2EA;
-  --shadow-sm: 0 2px 8px rgba(15, 30, 54, 0.06);
-  --shadow-md: 0 10px 28px rgba(15, 30, 54, 0.10);
-  --radius: 8px;
-}
-
-*, *::before, *::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-  font-size: 16px;
-}
-
-body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  color: var(--text-dark);
-  background-color: var(--bg-white);
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
-a {
-  color: var(--primary-navy);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-a:hover {
-  color: var(--accent-gold);
-}
-
-.container {
-  width: 100%;
-  max-width: 1220px;
-  margin: 0 auto;
-  padding: 0 1.5rem;
-}
-
-/* Typography */
-h1, h2, h3, h4 {
-  color: var(--primary-navy);
-  font-weight: 700;
-  line-height: 1.25;
-  margin-bottom: 0.75rem;
-}
-
-h1 { font-size: clamp(2rem, 3.6vw, 3rem); letter-spacing: -0.02em; }
-h2 { font-size: clamp(1.6rem, 2.8vw, 2.25rem); letter-spacing: -0.015em; }
-h3 { font-size: 1.3rem; }
-h4 { font-size: 1.05rem; }
-
-p {
-  margin-bottom: 1rem;
-  color: var(--text-muted);
-}
-
-.eyebrow {
-  display: inline-block;
-  font-size: 0.78rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--accent-gold);
-  margin-bottom: 0.65rem;
-}
-
-.lead-subtitle {
-  font-size: 1.12rem;
-  font-weight: 600;
-  color: var(--steel-slate);
-  margin-bottom: 1rem;
-}
-
-/* ==========================================================================
-   Header & Navigation (Fixed Standard Logo Sizing & Single-Row Nav)
-   ========================================================================== */
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background: var(--bg-white);
-  border-bottom: 1px solid var(--border-light);
-  box-shadow: var(--shadow-sm);
-}
-
-.nav-wrapper {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  height: 76px;
-  gap: 1.5rem;
-}
-
-.brand-logo {
-  display: inline-flex;
-  align-items: center;
-  flex-shrink: 0;
-}
-
-.brand-logo img {
-  height: 46px;
-  width: auto;
-  max-width: 190px;
-  object-fit: contain;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  list-style: none;
-  gap: 1.65rem;
-}
-
-.nav-links li {
-  white-space: nowrap;
-}
-
-.nav-links a {
-  font-size: 0.94rem;
-  font-weight: 600;
-  color: var(--primary-navy);
-  padding: 0.4rem 0;
-  border-bottom: 2px solid transparent;
-  white-space: nowrap;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-  color: var(--accent-gold);
-  border-bottom-color: var(--accent-gold);
-}
-
-.nav-links a.nav-cta {
-  background: var(--primary-navy);
-  color: var(--bg-white);
-  padding: 0.55rem 1.15rem;
-  border-radius: 6px;
-  border-bottom: none;
-}
-
-.nav-links a.nav-cta:hover,
-.nav-links a.nav-cta.active {
-  background: var(--accent-gold);
-  color: var(--primary-navy);
-}
-
-.mobile-menu-btn {
-  display: none;
-  background: none;
-  border: 1px solid var(--border-light);
-  border-radius: 6px;
-  font-size: 1.4rem;
-  padding: 0.35rem 0.7rem;
-  color: var(--primary-navy);
-  cursor: pointer;
-}
-
-/* ==========================================================================
-   Buttons
-   ========================================================================== */
-.btn-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.9rem;
-  margin-top: 1.5rem;
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.82rem 1.55rem;
-  font-size: 0.95rem;
-  font-weight: 600;
-  border-radius: 6px;
-  border: 1.5px solid transparent;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.btn-primary {
-  background: var(--primary-navy);
-  color: var(--bg-white);
-  border-color: var(--primary-navy);
-}
-
-.btn-primary:hover {
-  background: var(--steel-slate);
-  border-color: var(--steel-slate);
-  color: var(--bg-white);
-}
-
-.btn-secondary {
-  background: var(--bg-white);
-  color: var(--primary-navy);
-  border-color: var(--primary-navy);
-}
-
-.btn-secondary:hover {
-  background: var(--bg-pearl);
-  color: var(--primary-navy);
-}
-
-.btn-gold {
-  background: var(--accent-gold);
-  color: var(--primary-navy);
-  border-color: var(--accent-gold);
-}
-
-.btn-gold:hover {
-  background: var(--accent-gold-hover);
-  border-color: var(--accent-gold-hover);
-  color: var(--primary-navy);
-}
-
-/* ==========================================================================
-   Hero Sections (Standard Subpage Hero + Full-Bleed Home Hero)
-   ========================================================================== */
-.hero {
-  background: linear-gradient(135deg, var(--bg-pearl) 0%, #FFFFFF 100%);
-  padding: 4.5rem 0;
-  border-bottom: 1px solid var(--border-light);
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 2.75rem;
-  align-items: center;
-}
-
-.hero-media {
-  background: var(--bg-white);
-  padding: 0.75rem;
-  border-radius: var(--radius);
-  border: 1px solid var(--border-light);
-  box-shadow: var(--shadow-md);
-}
-
-.hero-media img {
-  width: 100%;
-  border-radius: 4px;
-}
-
-/* Full-Page Cover Hero (Home Page) */
-.hero-full {
-  position: relative;
-  min-height: 620px;
-  display: flex;
-  align-items: center;
-  background-image: linear-gradient(
-    90deg,
-    rgba(9, 19, 36, 0.92) 0%,
-    rgba(15, 30, 54, 0.82) 52%,
-    rgba(15, 30, 54, 0.42) 100%
-  ), url('/images/hero-bess-ecosystem.png');
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
-  padding: 5.5rem 0;
-  color: var(--bg-white);
-}
-
-.hero-full-content {
-  max-width: 720px;
-}
-
-.hero-full .eyebrow {
-  color: var(--accent-gold);
-}
-
-.hero-full h1 {
-  color: var(--bg-white);
-}
-
-.hero-full .lead-subtitle {
-  color: #E2E8F0;
-}
-
-.hero-full p {
-  color: #CBD5E1;
-}
-
-.hero-full .btn-primary {
-  background: var(--accent-gold);
-  border-color: var(--accent-gold);
-  color: var(--primary-navy);
-}
-
-.hero-full .btn-primary:hover {
-  background: var(--accent-gold-hover);
-  border-color: var(--accent-gold-hover);
-  color: var(--primary-navy);
-}
-
-.hero-full .btn-secondary {
-  background: rgba(255, 255, 255, 0.12);
-  border-color: rgba(255, 255, 255, 0.65);
-  color: var(--bg-white);
-  backdrop-filter: blur(4px);
-}
-
-.hero-full .btn-secondary:hover {
-  background: var(--bg-white);
-  border-color: var(--bg-white);
-  color: var(--primary-navy);
-}
-
-/* ==========================================================================
-   Sections & Grids
-   ========================================================================== */
-.section-white {
-  padding: 4.5rem 0;
-  background: var(--bg-white);
-}
-
-.section-pearl {
-  padding: 4.5rem 0;
-  background: var(--bg-pearl);
-  border-top: 1px solid var(--border-light);
-  border-bottom: 1px solid var(--border-light);
-}
-
-.section-navy {
-  padding: 4.5rem 0;
-  background: var(--primary-navy);
-  color: var(--bg-white);
-  text-align: center;
-}
-
-.section-navy h2 {
-  color: var(--bg-white);
-}
-
-.section-navy p {
-  color: #CBD5E1;
-  max-width: 740px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.section-navy .btn-group {
-  justify-content: center;
-}
-
-.section-header {
-  max-width: 780px;
-  margin-bottom: 2.75rem;
-}
-
-.section-navy .section-header {
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.grid-2 {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 2rem;
-}
-
-.grid-3 {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-}
-
-/* ==========================================================================
-   Cards
-   ========================================================================== */
-.card {
-  background: var(--bg-white);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius);
-  padding: 1.85rem;
-  box-shadow: var(--shadow-sm);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.card:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-md);
-}
-
-.card-accent-top {
-  border-top: 4px solid var(--primary-navy);
-}
-
-.card-accent-gold {
-  border-top: 4px solid var(--accent-gold);
-}
-
-.card-img-wrap {
-  width: 100%;
-  height: 210px;
-  overflow: hidden;
-  border-radius: 6px;
-  border: 1px solid var(--border-light);
-  margin-bottom: 1.25rem;
-  background: var(--bg-pearl);
-}
-
-.card-img-wrap img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.cat-badge {
-  display: inline-block;
-  font-size: 0.74rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--steel-slate);
-  background: var(--bg-pearl);
-  padding: 0.28rem 0.65rem;
-  border-radius: 4px;
-  margin-bottom: 0.75rem;
-}
-
-.card-link {
-  display: inline-block;
-  margin-top: 1rem;
-  font-weight: 700;
-  font-size: 0.92rem;
-  color: var(--primary-navy);
-}
-
-.card-link:hover {
-  color: var(--accent-gold);
-}
-
-.pillar-num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: var(--primary-navy);
-  color: var(--accent-gold);
-  font-weight: 700;
-  margin-bottom: 0.9rem;
-}
-
-/* ==========================================================================
-   Tables, Notices, Presence Box & Forms
-   ========================================================================== */
-.spec-table-wrap {
-  width: 100%;
-  overflow-x: auto;
-  background: var(--bg-white);
-  border: 1px solid var(--border-light);
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="footer-brand">AVS INDUSTRY LTD</span>
+          <p>Integrated battery engineering, gigafactory development, technology transfer and energy storage solutions.</p>
+          <p><strong>UK HQ:</strong> 20 Wenlock Road, London, N1 7GU, United Kingdom</p>
+          <p><strong>India APAC:</strong> Pune, Maharashtra, India</p>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/insights-resources/">Insights &amp; Resources</a></li>
+            <li><a href="/contact/">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul class="footer-links">
+            <li><a href="/products/utility-scale-bess/">Utility-Scale BESS</a></li>
+            <li><a href="/products/commercial-industrial-bess/">Commercial &amp; Industrial BESS</a></li>
+            <li><a href="/products/lfp-battery-cells/">LFP Battery Cells</a></li>
+            <li><a href="/products/battery-pack-components/">Battery Pack Components</a></li>
+            <li><a href="/products/bess-ckd-skd/">BESS CKD &amp; SKD Supply</a></li>
+            <li><a href="/products/battery-testing-equipment/">Battery Testing Equipment</a></li>
+            <li><a href="/products/battery-material-handling-equipment/">Material Handling Equipment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Direct Enquiries</h4>
+          <ul class="footer-links">
+            <li>UK &amp; Global: <a href="mailto:info@avsindustryltd.com">info@avsindustryltd.com</a></li>
+            <li>India &amp; APAC: <a href="mailto:solutions@avsindustryltd.com">solutions@avsindustryltd.com</a></li>
+            <li>India Tel: <a href="tel:+919225335638">+91 92253 35638</a></li>
+            <li>UK Tel: <a href="tel:+447599279120">+44 7599 279120</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AVS Industry Ltd. Registered in England &amp; Wales. All rights reserved.</span>
+        <span>All product specifications are indicative and subject to project validation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (menuToggle && navMenu) {
+      menuToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('open');
+      });
+    }
+  </script>
+</body>
+</html>
